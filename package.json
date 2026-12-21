@@ -1,6 +1,6 @@
 {
   "name": "@sequencemedia/gulp-clean-css",
-  "version": "1.0.313",
+  "version": "1.0.314",
   "description": "Clean CSS for Gulp",
   "keywords": [
     "css",

@@ -46,7 +46,7 @@
     "@babel/preset-env": "7.29.7",
     "@sequencemedia/eslint-config-standard": "0.4.17",
     "eslint": "10.17.0",
-    "globals": "^17.15.0",
+    "globals": "^17.15.1",
     "husky": "^9.1.7"
   },
   "files": [
